@@ -1,7 +1,9 @@
 ## OVERVIEW
 This architecture demonstrates a Cloud Computing-based IoT system designed for HVAC monitoring and control using FlowFuse, Node-RED, and MQTT communication. The system integrates IoT sensors to collect environmental data and presents it in a cloud-hosted dashboard for visualization and decision-making. It also supports integration with third-party services for expanded functionality.
 
-![Cloud Architecture](https://drive.google.com/file/d/1jcQImOts87ZaYQaiocEtahr5e0grREOr/view?usp=drive_link)
+<div align="center">
+  <img src="https://drive.google.com/uc?export=view&id=1jcQImOts87ZaYQaiocEtahr5e0grREOr" alt="Cloud Architecture" width="600"/>
+</div>
 
 ## DESCRIPTION OF LAYERS
 ### 1. IoT Devices Layer
