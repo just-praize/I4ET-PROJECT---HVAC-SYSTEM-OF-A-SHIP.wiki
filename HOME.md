@@ -21,8 +21,8 @@ Data is published via MQTT for real-time remote monitoring, alerts, and historic
 
 | STEP            | WHAT HAPPENS                                                                                                                    |
 |-----------------|-----------------------------------------------------------------------------------------------------------------------------------|
-| **1. MEASURING**   | 🌡️💧DHT11 Temperature and Humidity, 🔊 HC-SR04 occupancy, ⛽️ MQ-135 CO₂, ⏰ DS3231 RTC → sensors read every 5 s                                  |
-| **2. DECIDING**    | 🤖 Onboard logic applies comfort & safety rules (e.g. T>25 °C & RH>65 % → AC+Fan; T<16 °C & RH<45 % → Heater; if occupied & CO₂ > 900 ppm → alarm) |
+| **1. MEASURING**   | 🌡️💧DHT11 Temperature and Humidity, 🔊 HC-SR04 occupancy, ⛽️ MQ-7 CO₂, ⏰ DS1307 RTC → sensors read every 5 s                                  |
+| **2. DECIDING**    | 🤖 Onboard logic applies comfort & safety rules (e.g. T > 25°C & RH > 65% → AC + Fan; T < 16°C & RH < 45% → Heater; if occupied & CO₂ > 900 ppm → alarm) |
 | **3. ACTUATING**   | 💡 LEDs indicate AC (🟡), heater (🔴), fan (🟢); 🔊 buzzer & red LED for high CO₂ alerts      |
 | **4. PUBLISHING**  | 📤 Every 5 s, publish JSON (timestamp, readings, occupancy, actuator states, alerts) to MQTT topic .            |
 
@@ -36,7 +36,7 @@ Data is published via MQTT for real-time remote monitoring, alerts, and historic
 - **🚶 Occupancy-Aware CO₂ Alerts**  
   CO₂ checks only when people are present to reduce false alarms.
 - **⏰ Real-Time Clock**  
-  DS3231 RTC ensures accurate, timestamped data.
+  DS1307 RTC ensures accurate, timestamped data.
 
 ---
 
@@ -46,7 +46,7 @@ Data is published via MQTT for real-time remote monitoring, alerts, and historic
 | 🌡️ DHT11 (Temperature & Humidity)                           | Measure temp & relative humidity         |
 | 🔊 HC-SR04 Ultrasonic                                       | Detect presence & occupancy              |
 | ⛽️ MQ-7 Gas Sensor                              | Monitor CO₂ levels                       |
-| ⏰ DS3231 RTC Module                                         | Provide accurate timestamps              |
+| ⏰ DS1307 RTC Module                                         | Provide accurate timestamps              |
 | 💡 RGB LEDs (🟡 AC, 🔴 Heater, 🟢 Fan)                        | Visual status indicators                 |
 | 🔊 Buzzer + 🔴 LED                                           | Audible & visual alerts for high CO₂     |
 
