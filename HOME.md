@@ -55,6 +55,5 @@ This system controls a compartment’s climate by:
 2. HC-SR04 Ultrasonic Sensor          
 3. MQ-135 (or MQ-7) Gas Sensor       
 4. DS3231 RTC Module  
-5. LEDs (Blue, Green, Red)          
+5. LEDs (Yellow, Green, Red)          
 6. Buzzer
-7. Push Button
