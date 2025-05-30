@@ -1,59 +1,57 @@
-**Welcome to the I4ET-PROJECT---HVAC-SYSTEM-OF-A-SHIP wiki!**
+<div align="center">
+  <h1> Welcome to our I4ET-PROJECT Wiki: HVAC System of a Ship 🚢</h1>
+</div>
 
-## **GROUP MEMBERS**
-* OJOR Praise Chidera
-* DHAYALAN Hari
-* KACI Wassim
+---
 
-## **📝 BRIEF DESCRIPTION OF PROJECT**
-The goal is to design and implement an intelligent, cloud-connected HVAC (Heating, Ventilation, and Air Conditioning) system for ship compartments. Built around an ESP8266 NodeMCU, it monitors temperature, humidity, occupancy, and CO₂ levels to optimize comfort, safety, and energy efficiency. Data and alerts are published to an MQTT broker for real-time remote monitoring and historical logging.
+## 👩‍💻 **GROUP MEMBERS**
+- **OJOR Praise Chidera**  
+- **DHAYALAN Hari**  
+- **KACI Wassim**
 
-## **🛠️ BREAKDOWN OF SYSTEM**
-This system controls a compartment’s climate by:
+---
 
-1. **MEASURING**
-   - **Temperature** & **Humidity** (DHT11)
-   - **Occupancy** (HC-SR04 ultrasonic)
-   - **CO₂ levels** (MQ-series gas sensor)
-   - **Real Time** (DS3231 RTC)
+## 📝 **PROJECT OVERVIEW**
+An **intelligent**, **cloud-connected** HVAC system for ship compartments—built around an **ESP8266 NodeMCU**—that monitors 🌡️ temperature, 💧 humidity, 🚶 occupancy, and 🦠 CO₂ levels to optimize comfort and safety.
+Data is published via MQTT for real-time remote monitoring, alerts, and historical logging.
 
-2. **DECIDING** (onboard logic)
-   - Keep **T < 25 °C** & **RH < 65 %**
-   - If **T > 25 °C** & **RH > 65 %** → **AC + Fan**
-   - If **T < 16 °C** & **RH < 45 %** → **Heater**
-   - If **T > 25 °C** & **RH < 45 %** → **AC**
-   - If **T < 16 °C** & **RH > 65 %** → **Heater + Fan**
-   - Else → **Fan only**
-   - If occupied & **CO₂ > 600 ppm** → **Buzzer + CO₂ LED**
+---
 
-3. **ACTUATING**
-   - **Relays** to switch AC, Heater, and Fan
-   - **RGB LEDs** for visual status (Blue = AC, Red = Heater, Green = Fan)
-   - **Red LED + Buzzer** for high CO₂ alerts
+## 🛠️ **SYSTEM BREAKDOWN**
 
-4. **PUBLISHING**
-   - Periodically (every 5 s) publishes JSON to MQTT
-   - Includes timestamp, sensor readings, occupancy, actuator states, and CO₂ alerts
+| STEP            | WHAT HAPPENS                                                                                                                    |
+|-----------------|-----------------------------------------------------------------------------------------------------------------------------------|
+| **1. MEASURING**   | 🌡️💧DHT11 Temperature and Humidity, 🔊 HC-SR04 occupancy, ⛽️ MQ-135 CO₂, ⏰ DS3231 RTC → sensors read every 5 s                                  |
+| **2. DECIDING**    | 🤖 Onboard logic applies comfort & safety rules (e.g. T>25 °C & RH>65 % → AC+Fan; T<16 °C & RH<45 % → Heater; if occupied & CO₂ > 900 ppm → alarm) |
+| **3. ACTUATING**   | 💡 LEDs indicate AC (🟡), heater (🔴), fan (🟢); 🔊 buzzer & red LED for high CO₂ alerts      |
+| **4. PUBLISHING**  | 📤 Every 5 s, publish JSON (timestamp, readings, occupancy, actuator states, alerts) to MQTT topic .            |
 
-## ✨ FEATURES
+---
 
-- **Autonomous Decision Making**  
-  All control logic runs on the ESP8266 — No external controller needed.
+## ✨ **KEY FEATURES**
+- **🛡️ Autonomous Control**  
+  All decision-making runs on the ESP8266—no external controller needed.
+- **☁️ Cloud Connectivity**  
+  Wi-Fi + MQTT enable live dashboards, alerts & long-term logging.
+- **🚶 Occupancy-Aware CO₂ Alerts**  
+  CO₂ checks only when people are present to reduce false alarms.
+- **⏰ Real-Time Clock**  
+  DS3231 RTC ensures accurate, timestamped data.
 
-- **Cloud Connectivity**  
-  Wi-Fi + MQTT for remote monitoring, data logging, and alerting.
+---
 
-- **Occupancy-Aware CO₂ Alerts**  
-  Only checks CO₂ when people are present → reduces false alarms.
+## 📋 **REQUIRED SENSORS AND ACTUATORS**
+| DEVICE                                                     |PURPOSE                                 |
+|-------------------------------------------------------------|------------------------------------------|
+| 🌡️ DHT11 (Temperature & Humidity)                           | Measure temp & relative humidity         |
+| 🔊 HC-SR04 Ultrasonic                                       | Detect presence & occupancy              |
+| ⛽️ MQ-7 Gas Sensor                              | Monitor CO₂ levels                       |
+| ⏰ DS3231 RTC Module                                         | Provide accurate timestamps              |
+| 💡 RGB LEDs (🟡 AC, 🔴 Heater, 🟢 Fan)                        | Visual status indicators                 |
+| 🔊 Buzzer + 🔴 LED                                           | Audible & visual alerts for high CO₂     |
 
-- **Real-Time Clock (RTC)**  
-  Timestamped data for accurate historical records.
+---
 
-
-## **📋 REQUIRED SENSORS AND ACTUATORS**
-1. DHT11 Temperature & Humidity Sensor
-2. HC-SR04 Ultrasonic Sensor          
-3. MQ-135 (or MQ-7) Gas Sensor       
-4. DS3231 RTC Module  
-5. LEDs (Yellow, Green, Red)          
-6. Buzzer
+<div align="center">
+  <em>No switches. No overthinking. Just smart air. ⛴️🌊</em>
+</div>
