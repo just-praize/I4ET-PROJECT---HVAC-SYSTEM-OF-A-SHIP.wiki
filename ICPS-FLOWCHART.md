@@ -18,7 +18,7 @@
 > ✅ _“Polished & production-ready!”_
 
 <div align="center">
-  <img src="https://drive.google.com/uc?export=view&id=1c6qgSeBcmThxhO-BlZ_Wqsrz5mgBkz8S" alt="ICPS Final Flowchart"/>
+  <img src="https://drive.google.com/uc?export=view&id=1jOXXs0kYWvXmC_hXgF6uxQEYDSkiDJr-" alt="ICPS Final Flowchart"/>
 </div>
 
 ---
