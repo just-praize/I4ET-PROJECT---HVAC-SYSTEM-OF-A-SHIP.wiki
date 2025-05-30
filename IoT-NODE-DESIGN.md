@@ -37,12 +37,9 @@ This section walks through the full hardware implementation of our ESP8266-based
 
 <div align="center">
   <img src="https://drive.google.com/uc?export=view&id=1BDsR8JzREiVqvMmyUcmpkaJ3Bq_lJJ1Z" alt="PCB View"/>
-  <p><strong></strong> Schematic layout of the system architecture</p>
+  <p><strong></strong> PCB View of Ship HVAC System</p>
 </div>
 
 
 ---
 
-<div align="center">
-  <em>Ready to solder and deploy—our HVAC IoT node is now prototyped, documented, and production-ready! 🔧🌡️</em>
-</div>
