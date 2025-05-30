@@ -40,7 +40,7 @@ Data is published via MQTT for real-time remote monitoring, alerts, and historic
 
 ---
 
-## 📋 **REQUIRED SENSORS AND ACTUATORS**
+## 📋 **SENSORS AND ACTUATORS**
 | DEVICE                                                     |PURPOSE                                 |
 |-------------------------------------------------------------|------------------------------------------|
 | 🌡️ DHT11 (Temperature & Humidity)                           | Measure temp & relative humidity         |
