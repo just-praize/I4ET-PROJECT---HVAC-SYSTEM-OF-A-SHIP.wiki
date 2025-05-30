@@ -1,10 +1,37 @@
-# INTELLIGENT CYBER-PHYSICAL SYSTEM (ICPS) FLOWCHART
+<div align="center">
+  <h1> ICPS Project Flowcharts 🔄🤖</h1>
+</div>
 
-Below you will find a preliminary flowchart that outlines the key processes and components of our ICPS project. This diagram serves as an initial guide to help visualize the workflow and overall system structure. Please note that this flowchart is a work in progress and will be updated as the project evolves.
+---
 
-![ICPS Project Flowchart](https://drive.google.com/uc?export=view&id=1jUvDxPqd1W4n9ZFN8WfxR-XOLfexQuBS)
+## 🌱 **1. PRELIMINARY FLOWCHART**  
+> 🚧 _“First draft – mapping out the big picture!”_
 
-# UPDATED INTELLIGENT CYBER-PHYSICAL SYSTEM (ICPS) FLOWCHART
-The finalized flowchart for the ICPS (Intelligent Cyber-Physical System) project has been completed and is shown in the image below. This updated diagram reflects the refined system architecture and workflow based on recent design improvements and project developments. It offers a clearer and more accurate representation of the key components, data flow, and interactions within the system.
-![ICPS Project Flowchart](https://drive.google.com/uc?export=view&id=1c6qgSeBcmThxhO-BlZ_Wqsrz5mgBkz8S)
-This version supersedes the preliminary flowchart and is intended to serve as the primary visual reference for the ICPS implementation phase. Future updates will be made here as necessary to reflect any further enhancements.
+<div align="center">
+  <img src="https://drive.google.com/uc?export=view&id=1jUvDxPqd1W4n9ZFN8WfxR-XOLfexQuBS" alt="ICPS Preliminary Flowchart"/>
+</div>
+
+
+---
+
+## 🚀 **2. UPDATED (FINALIZED) FLOWCHART**  
+> ✅ _“Polished & production-ready!”_
+
+<div align="center">
+  <img src="https://drive.google.com/uc?export=view&id=1c6qgSeBcmThxhO-BlZ_Wqsrz5mgBkz8S" alt="ICPS Final Flowchart"/>
+</div>
+
+---
+
+## 🛠️ **HOW TO READ THESE CHARTS**
+
+1. **Start at the top** – sensor inputs trigger the pipeline.  
+2. **Follow the arrows** – data moves through edge logic, cloud ingestion, processing, and visualization.  
+3. **Decision diamonds** 📐 – key branching logic (alert thresholds, occupancy checks).  
+4. **Circular loops** 🔄 – feedback paths for actuation or notifications.  
+
+---
+
+<div align="center">
+  <em>Goal: Intelligence Onboard. Comfort Everywhere. ⛴️</em>
+</div>
