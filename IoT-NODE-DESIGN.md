@@ -4,7 +4,7 @@ This section walks through the full hardware implementation of our ESP8266-based
 
 ---
 
-## 🔌 Components Used
+## 🔌 COMPONENTS USED
 
 - **ESP8266 (NodeMCU)** – Wi-Fi microcontroller  
 - **DHT11 Sensor** – Temperature & Humidity  
@@ -16,7 +16,7 @@ This section walks through the full hardware implementation of our ESP8266-based
 
 ---
 
-## 🥇 1. Breadboard View
+## 🥇 1. BREADBOARD VIEW
 
 <div align="center">
   <img src="https://drive.google.com/uc?export=download&id=1P42qf2cHBNUQQzMkL7WLdpFppDT91BOX" alt="Project Wiring"/>
@@ -25,7 +25,7 @@ This section walks through the full hardware implementation of our ESP8266-based
 
 ---
 
-## 🥈 2. Schematic View
+## 🥈 2. SCHEMATIC VIEW
 
 <div align="center">
   <img src="https://drive.google.com/uc?export=download&id=1_1VugGr0SF2_nVfZqP1FCs67FGAofiqy" alt="Project Schematic"/>
@@ -33,7 +33,7 @@ This section walks through the full hardware implementation of our ESP8266-based
 </div>
 
 
-## 🥉 3. PCB View
+## 🥉 3. PCB VIEW
 
 <div align="center">
   <img src="https://drive.google.com/uc?export=view&id=1BDsR8JzREiVqvMmyUcmpkaJ3Bq_lJJ1Z" alt="PCB View"/>
